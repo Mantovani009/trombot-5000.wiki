@@ -5,12 +5,17 @@ Na etapa final tivemos alguns problemas, como:
 
 * 🔌 Esquecemos de fazer a interligação de dois cabos.
 * 🔀 Dificuldades na organização dos cabos na parte inferior do robô.
+* 🔧 Problemas com a soldagem e entendimento das conexões corretas.
 
-Apesar disso, conseguimos superar os obstáculos e **finalizar o projeto com êxito**.
+Também ocorreram algumas **discussões no grupo**, principalmente por causa da montagem dos fios e decisões sobre a organização.
+Mesmo assim, conseguimos nos entender, dividir melhor as tarefas e **trabalhar juntos de forma colaborativa**.
+
+Apesar dos obstáculos, conseguimos superar as dificuldades e **finalizar o projeto com êxito**.
+
 Durante o processo, aprendemos muito, como:
 
 * 🔥 Utilizar corretamente o ferro de solda.
 * 🛠️ Montar um carrinho utilizando sucata e componentes simples.
-* 🤝 Trabalhar em equipe, resolvendo problemas juntos.
+* 🤝 Valorizar o trabalho em equipe e a comunicação para resolver problemas.
 
-Esse projeto mostrou na prática a importância da **organização, paciência e colaboração**.
+Esse projeto mostrou na prática a importância da **organização, paciência e colaboração** para alcançar bons resultados.

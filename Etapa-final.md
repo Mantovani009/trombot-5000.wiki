@@ -1,49 +1,44 @@
-🚧 Status do Projeto
 
-📍 Etapa atual: Finalização
 
-✅ Estrutura concluída
+# 🚧 Status do Projeto
 
-✅ Motores e rodas instalados
+📍 **Etapa atual:** Finalização
 
-⏳ Falta apenas a soldagem final
+* ✅ Estrutura concluída
+* ✅ Motores e rodas instalados
+* ⏳ Soldagem final pendente
+* ⏳ Organização dos componentes e fios pendente
 
-⏳ Organização dos componentes e fios
+---
 
-🛠️ Materiais Utilizados
+# 🛠️ Materiais Utilizados
 
-Fios
+* Fios
+* Estanho para solda
+* Rodas
+* Chassi do robô
+* Parafusos
+* Baterias / Pilhas
+* Suporte para pilhas
+* Motores
 
-Estanho para solda
+---
 
-Rodas
+# ⚡ Etapas de Montagem
 
-Chassi do robô
+### ✅ Já concluído
 
-Parafusos
+* Montagem do chassi
+* Fixação dos motores
+* Instalação das rodas
+* Primeiras conexões elétricas
 
-Baterias / Pilhas
+### 🔜 Próximos passos
 
-Suporte para pilhas
+* Finalizar soldagem dos fios
+* Organizar a fiação e componentes
+* Preparar para os primeiros testes
 
-Motores
+---
 
-⚡ Etapas de Montagem
-✅ Já concluído
-
-Montagem do chassi
-
-Fixação dos motores
-
-Instalação das rodas
-
-Primeiras conexões elétricas
-
-🔜 Próximos passos
-
-Finalizar soldagem dos fios
-
-Organizar a fiação e componentes
-
-Preparar para os primeiros testes
-
+Quer que eu monte também um **checklist estilo GitHub** (com [x] e [ ] ) para mostrar o progresso de forma ainda mais visual?

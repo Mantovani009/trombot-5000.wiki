@@ -1,4 +1,4 @@
-# Projeto de Robô – TrombOt500
+# Projeto de Robô – primeira etapa
 
 ## 1. Objetivo do Projeto
 O **TrombOt500** é um robô autônomo capaz de **desviar de obstáculos** utilizando sensores e motores controlados por um microcontrolador.  

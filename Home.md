@@ -89,12 +89,6 @@ Robo Desvia 🤖
 O Robo Desvia é um projeto em desenvolvimento nas aulas de Robótica e Eletrônica no SENAC.
 A proposta é criar um robô capaz de se movimentar e desviar de obstáculos, aplicando conceitos de montagem, soldagem e eletrônica básica.
 
-Robo Desvia 🤖
-📌 Visão Geral
-
-O Robo Desvia é um projeto em desenvolvimento nas aulas de Robótica e Eletrônica no SENAC.
-A proposta é criar um robô capaz de se movimentar e desviar de obstáculos, aplicando conceitos de montagem, soldagem e eletrônica básica.
-
 🚧 Status do Projeto
 
 🔧 Ainda em construção

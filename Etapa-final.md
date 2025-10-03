@@ -39,6 +39,3 @@
 * Organizar a fiação e componentes
 * Preparar para os primeiros testes
 
----
-
-Quer que eu monte também um **checklist estilo GitHub** (com [x] e [ ] ) para mostrar o progresso de forma ainda mais visual?

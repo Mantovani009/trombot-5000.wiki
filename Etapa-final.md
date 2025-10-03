@@ -47,10 +47,3 @@ Organizar a fiação e componentes
 
 Preparar para os primeiros testes
 
-🚧 Dificuldades Encontradas
-
-Soldagem dos fios: alguns pontos não fixaram bem e precisam ser refeitos.
-
-Fixação das peças: ajustes no suporte das pilhas e motores para maior firmeza.
-
-Organização da fiação: fios soltos dificultam a finalização e precisam ser ajustados.

@@ -82,7 +82,7 @@ O projeto envolve tanto a **simulação no Tinkercad** quanto a **montagem físi
   - Fotos da simulação e montagem física  
   - Testes e ajustes finais  
 
-# 🤖 Robo Desvia Sgunda etapa
+# 🤖 Robo Desvia- Sgunda etapa
 
 ## 📌 Visão Geral
 
